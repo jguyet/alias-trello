@@ -1,3 +1,8 @@
 node_modules/
 *.log
 .DS_Store
+
+# Added by Kalit
+.env
+.env.*
+.feed/
